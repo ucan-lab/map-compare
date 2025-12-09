@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google Maps × MapTiler 比較</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <div class="provider-switch">
+          <button type="button" class="provider-button" data-provider="google">Google Maps</button>
+          <button type="button" class="provider-button" data-provider="maptiler">MapTiler</button>
+        </div>
+        <form id="search-form" class="search-form">
+          <label class="search-label" for="address-input">住所検索</label>
+          <input id="address-input" name="address" type="text" placeholder="例: 東京駅" autocomplete="off" required />
+          <button type="submit">検索</button>
+        </form>
+      </header>
+      <main class="main">
+        <div id="map" class="map-view" role="region" aria-label="地図表示エリア"></div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
